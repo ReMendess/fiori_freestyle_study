@@ -1,0 +1,88 @@
+/* Fundo da página */
+.pageBackground {
+    background-color: #4117cb;
+}
+
+/* Container das caixas */
+.boxContainer {
+    padding: 2rem;
+}
+
+
+/* =========================
+   CAIXAS
+   ========================= */
+
+.customBox {
+    width: 200px;
+    height: 120px;
+
+    padding: 1rem;
+    margin: 0.5rem;
+
+    border-radius: 12px;
+
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+/* =========================
+   CORES
+   ========================= */
+
+.boxRed {
+    background-color: #e74c3c;
+}
+
+.boxBlue {
+    background-color: #3498db;
+}
+
+.boxGreen {
+    background-color: #2ecc71;
+}
+
+.boxOrange {
+    background-color: #f39c12;
+}
+
+
+/* =========================
+   HOVER
+   ========================= */
+
+.customBox:hover {
+    transform: scale(1.05);
+
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.3);
+}
+
+
+/* =========================
+   ÍCONE
+   ========================= */
+
+.customIcon {
+    font-size: 2.5rem;
+    color: white;
+
+    margin-bottom: 0.5rem;
+}
+
+
+/* =========================
+   TEXTO
+   ========================= */
+
+.customText {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: white;
+}

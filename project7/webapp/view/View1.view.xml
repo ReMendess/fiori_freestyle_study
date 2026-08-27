@@ -1,0 +1,74 @@
+<mvc:View controllerName="project7.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc" displayBlock="true"
+    xmlns="sap.m"
+    xmlns:f="sap.f"
+    xmlns:core="sap.ui.core">
+    <Page
+        id="page"
+        title="CSS Playground"
+        class="pageBackground">
+
+        <content>
+
+            <HBox
+                class="boxContainer"
+                wrap="Wrap">
+
+                <VBox class="customBox boxRed">
+
+                    <core:Icon
+                        src="sap-icon://home"
+                        class="customIcon" />
+
+                    <Text
+                        text="Home"
+                        class="customText" />
+
+                </VBox>
+
+
+                <VBox class="customBox boxBlue">
+
+                    <core:Icon
+                        src="sap-icon://employee"
+                        class="customIcon" />
+
+                    <Text
+                        text="Users"
+                        class="customText" />
+
+                </VBox>
+
+
+                <VBox class="customBox boxGreen">
+
+                    <core:Icon
+                        src="sap-icon://accept"
+                        class="customIcon" />
+
+                    <Text
+                        text="Success"
+                        class="customText" />
+
+                </VBox>
+
+
+                <VBox class="customBox boxOrange">
+
+                    <core:Icon
+                        src="sap-icon://warning"
+                        class="customIcon" />
+
+                    <Text
+                        text="Warning"
+                        class="customText" />
+
+                </VBox>
+
+            </HBox>
+
+        </content>
+
+    </Page>
+
+</mvc:View>

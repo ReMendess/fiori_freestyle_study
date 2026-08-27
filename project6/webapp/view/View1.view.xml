@@ -1,0 +1,27 @@
+<mvc:View controllerName="project6.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc" displayBlock="true"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+        <content>
+            <List 
+            id ="companyList"
+            items = "{/SpfliSet}"
+            headerText="{i18n>company_list_header_txt}">
+                    <ObjectListItem id="spfliObjLstItem" title="{Cityfrom} {i18n>txt_to}  {Cityto}" type="Active"
+
+                    icon = "{
+                        path:'Fltime',
+                        formatter:'.formatter.setIconStatusFltime'
+                    }">
+                        <firstStatus>
+                            <ObjectStatus id="objStatus"
+                            text="{Fltime}"
+                            state="{= ${Fltime} > 300 ? 'Error': 'Success'}"></ObjectStatus>
+                            </firstStatus>
+                            <ObjectAttribute id="carrAttr" text="{Carrid}"></ObjectAttribute>
+                            <ObjectAttribute id="conAttr" text="{Connid}"></ObjectAttribute>
+                        </ObjectListItem>
+            </List>
+        </content>
+    </Page>
+</mvc:View>

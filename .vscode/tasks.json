@@ -1,0 +1,13 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "npm",
+			"label": "npm: unit-test - project6",
+			"path": "project6",
+			"script": "unit-test",
+			"problemMatcher": [],
+			"detail": "fiori run --config ./ui5-mock.yaml --open \"test/unit/unitTests.qunit.html\""
+		}
+	]
+}
